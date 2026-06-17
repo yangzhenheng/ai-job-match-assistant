@@ -1,0 +1,9 @@
+杨振恒 / Henny
+
+求职方向：AI助理工程师
+
+项目经验：
+- 搭建企业知识库 RAG 问答助手，使用 Python、FastAPI、FAISS、OpenAI API 完成文档检索和回答生成。
+- 开发 Excel/PDF 数据清洗工具，使用 pandas、openpyxl、pdfplumber 提取信息并生成 Markdown 报告。
+- 了解微信小程序后台接口开发，能完成简单管理工具和 API 对接。
+- 熟悉 Git 版本管理、Linux 常用命令和 Docker 基础部署。

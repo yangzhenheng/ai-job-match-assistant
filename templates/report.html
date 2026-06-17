@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>匹配报告</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>匹配度 {{ report.score }}%</h1>
+    <section><h2>岗位关键词</h2><p>{{ report.keywords|join(" / ") }}</p></section>
+    <section><h2>已匹配能力</h2><p>{{ report.matched|join(" / ") }}</p></section>
+    <section><h2>优化建议</h2><ul>{% for item in report.suggestions %}<li>{{ item }}</li>{% endfor %}</ul></section>
+    <section><h2>面试题</h2><ul>{% for item in report.questions %}<li>{{ item }}</li>{% endfor %}</ul></section>
+    <a href="/">返回</a>
+  </main>
+</body>
+</html>

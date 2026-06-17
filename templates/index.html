@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 岗位匹配助手</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>AI 岗位匹配助手</h1>
+    <form method="post" action="/analyze">
+      <label>岗位 JD<textarea name="jd_text" required></textarea></label>
+      <label>简历文本<textarea name="resume_text" required></textarea></label>
+      <button type="submit">生成分析报告</button>
+    </form>
+  </main>
+</body>
+</html>

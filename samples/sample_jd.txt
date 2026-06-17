@@ -1,0 +1,6 @@
+AI助理工程师岗位要求：
+1. 熟悉 OpenAI API 或兼容模型 API 调用，能搭建 AI 工具。
+2. 了解 RAG 知识库、向量检索、FAISS 或本地向量库。
+3. 能使用 Python 处理 Excel/PDF 数据，熟悉 pandas、openpyxl、pdfplumber。
+4. 具备小程序或后台工具开发经验，了解 Flask/FastAPI。
+5. 掌握 Git、Linux、Docker 基础部署。
